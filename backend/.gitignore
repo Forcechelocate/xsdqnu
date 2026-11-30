@@ -1,0 +1,9 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+/target/
+/uploads/
+/.m2/
+/.idea/
+*.iml
+.env
+application-local-private.yml
+/fallback-backup/
